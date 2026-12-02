@@ -140,7 +140,6 @@
 > ```
 > 
 
-
 >[!question]- Выборка записей fighters с registration_source = CREATED_BY_ORGANIZER у которых совпадают first_name и last_name
 >Все колонки дублирующихся записей
 >```

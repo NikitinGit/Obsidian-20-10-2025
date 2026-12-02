@@ -105,7 +105,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       },
       {
         "id": "43f8f4ac8fb0ba3f",
@@ -230,12 +230,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1 Проект и процесс.md",
+                "file": "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/Глоссарий лекции 1.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1.1 Проект и процесс"
+              "title": "Глоссарий лекции 1"
+            }
+          },
+          {
+            "id": "2a8dba8fd583f36e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1/note for repeate/Data Base/Команды MySQL.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Команды MySQL"
             }
           }
         ],
@@ -273,7 +287,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#flashcards",
+                "query": "VPN",
                 "matchingCase": true,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -399,34 +413,36 @@
       "flashcard-studio:Study flashcards": false
     }
   },
-  "active": "af07f7b0f12ad293",
+  "active": "149aeb9b90434fd5",
   "lastOpenFiles": [
-    "cache.db",
-    "Flashcard Studio/Exams/2026-11-21 1518 exam.md",
-    "1/note for repeate/ВУЗ/Управление цифровым продуктом/2 - юнит экономика.md",
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1 Проект и процесс.md",
-    "Flashcard Studio/Exams/2026-11-21 0052 exam.md",
-    "1/note for repeate/GIT.md",
-    "1/note for repeate/ВУЗ/Управление цифровым продуктом/Практика задание №1.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4.4 Рабочий день и окружение PM.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4.3 Hard и soft skills.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4.2 Лидер-слуга.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4.1 Талантовый треугольник PMI.md",
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1 Программный проект и его специфика.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.2 Особенности программного проекта/1.2.3 Знания — главный ресурс.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.2 Особенности программного проекта/1.2.2 Конус неопределённости.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.3 Статистика провалов и успехов/1.3 Статистика провалов и успехов.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.3 Статистика провалов и успехов/1.3.1 Chaos Report — 30-50-20.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.3 Статистика провалов и успехов/1.3.3 Что отличает успешные проекты.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.3 Статистика провалов и успехов/1.3.2 10 причин провалов.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.3 Статистика провалов и успехов/1.3.4 Российская специфика.md",
+    "1/note for repeate/Data Base/Команды MySQL.md",
+    "VPN/BASE VPN.md",
+    "1/СТЕНДАП.md",
+    "1/note for repeate/ВУЗ/Управление цифровым продуктом/Практика задание №1.md",
+    "1/note for repeate/Мониторинг/Grafana.md",
+    "1/ПОВТОРЕНИЯ КАЖДЫЙ ДЕНЬ.md",
+    "1/КУБИК РУБИК/Изменения зеркальности плоскостей.md",
+    "1/note for repeate/ВУЗ/Задачи.md",
+    "1/note for repeate/ВУЗ/Управление цифровым продуктом/2 - юнит экономика.md",
+    "Тестирование вызова.md",
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.2 Особенности программного проекта/1.2 Особенности программного проекта.md",
+    "Pasted image 20261126160154.png",
+    "1/note for repeate/JavaCore/Асинхронное программирование CompletableFuture.md",
+    "Flashcard Studio/Exams/2026-11-23 1201 exam.md",
+    "1/note for repeate/English/АНГЛИЙСКИЕ СЛОВА.md",
+    "Flashcard Studio/Exams/2026-11-22 1656 exam.md",
+    "Flashcard Studio/Exams/2026-11-22 1524 exam.md",
+    "1/note for repeate/ВУЗ/карьерное развитие/Резюме — Strikerstat.md",
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.2 Особенности программного проекта/1.2.6 IT-проект vs другие отрасли.md",
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.2 Особенности программного проекта/1.2.5 Технический долг.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.2 Особенности программного проекта/1.2.4 Изменчивость требований.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.2 Особенности программного проекта/1.2.1 Нематериальность.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1.1 Проект и процесс.md",
-    "Flashcard Studio/Exams/2026-11-21 0028 exam.md",
-    "1/note for repeate/ВУЗ/РУПП/Памятка — как строить конспекты и карточки.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1.6 Жизненный цикл — 5 групп процессов PMI.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1.5 Тест на проект — 5 признаков.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1.4 Шесть параметров PMI.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1.3 Тройное ограничение.md",
+    "cache.db",
     "Pasted image 20261120204343.png",
     "Pasted image 20261120203126.png",
     "1/note for repeate/ВУЗ/Управление цифровым продуктом/лекция 1",
@@ -440,13 +456,11 @@
     "Flashcard Studio",
     "Pasted image 20261102184354.png",
     "Pasted image 20261102183028.png",
-    "Pasted image 20261102182537.png",
     "1/note for repeate/ВУЗ/Управление цифровым продуктом",
     "1/note for repeate/Умник.md.tmp.13351.28f87165ea77",
     "VPN/BASE.md.tmp.16175.27c052f9e294",
     "VPN",
     "1/note for repeate/Spring/MapStruct.md.tmp.10459.4adc3e8ef34b",
-    "1/note for repeate/Data Base/SQL.md.tmp.10459.9b7c2dff08a3",
     "testFolder/demo canvas.canvas",
     "Untitled 1.canvas",
     "Untitled.canvas"
