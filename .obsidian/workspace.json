@@ -105,7 +105,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       },
       {
         "id": "43f8f4ac8fb0ba3f",
@@ -211,19 +211,7 @@
             }
           },
           {
-            "id": "2a8dba8fd583f36e",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 4 — Управление содержанием и требованиями.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "РУПП — лекция 4 — Управление содержанием и требованиями"
-            }
-          },
-          {
-            "id": "92e8e4e040a583bc",
+            "id": "dbc20d814dcef4ff",
             "type": "leaf",
             "state": {
               "type": "flashcard-studio-exam",
@@ -233,7 +221,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -393,10 +381,16 @@
       "flashcard-studio:Study flashcards": false
     }
   },
-  "active": "f45bc44579d0f6e2",
+  "active": "8322c3d8bfe7f097",
   "lastOpenFiles": [
-    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 4 — Управление содержанием и требованиями.pdf",
+    "1/note for repeate/JavaCore/Асинхронное программирование CompletableFuture.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/Глоссарий темы 2.md",
+    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 4 — Управление содержанием и требованиями.pdf",
+    "1/note for repeate/Kotlin/Kotlin Лямбда выражения.md",
+    "1/note for repeate/Kotlin/Kotlin корутины.md",
+    "1/СТЕНДАП.md",
+    "1/КУБИК РУБИК/Изменения зеркальности плоскостей.md",
+    "1/ПОВТОРЕНИЯ КАЖДЫЙ ДЕНЬ.md",
     "1/note for repeate/strikerStat/STR-1195/migration.md",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 7 — Освоенный объём и прогноз стоимости (слайды 215–218).pdf",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 6 — Ресурсы, команда и конфликты.pdf",
@@ -406,11 +400,9 @@
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/Глоссарий лекции 1.md",
     "1/note for repeate/ВУЗ/java/Проект экзамен 1 семестр.md",
     "VPN/BASE VPN.md",
-    "1/note for repeate/JavaCore/Асинхронное программирование CompletableFuture.md",
     "1/note for repeate/ВУЗ/java/урок 2.md",
     "1/note for repeate/ВУЗ/карьерное развитие/Резюме — Strikerstat.md",
     "1/note for repeate/strikerStat/StrikerStat-Plane.md",
-    "1/СТЕНДАП.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/4 Управление содержанием и требованиями.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/5 Планирование сроков и сетевые методы.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/6 Ресурсы, команда и конфликты.md",
@@ -423,10 +415,6 @@
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4 Роль руководителя проекта.md",
     "1/note for repeate/Data Base/Транзакции.md",
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.5 Проекты с ИИ/1.5 Проекты с ИИ.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.5 Проекты с ИИ/1.5.5 Утечки и ответственность за ИИ.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.5 Проекты с ИИ/1.5.6 Чек-лист одобрения ИИ-инструмента.md",
-    "1/note for repeate/ВУЗ/Управление цифровым продуктом/Практика задание №1.md",
-    "1/note for repeate/GIT.md",
     "Pasted image 20261126160154.png",
     "cache.db",
     "Pasted image 20261120204343.png",
