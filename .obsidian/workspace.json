@@ -188,16 +188,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1/note for repeate/JavaCore/JVM.md",
+                "file": "1/note for repeate/ВУЗ/информацционный менеджемент/урок 2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "JVM"
+              "title": "урок 2"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -231,7 +231,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ТЗКИ",
+                "query": "лид",
                 "matchingCase": true,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -252,7 +252,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -357,14 +358,20 @@
       "flashcard-studio:Study flashcards": false
     }
   },
-  "active": "8322c3d8bfe7f097",
+  "active": "f45bc44579d0f6e2",
   "lastOpenFiles": [
+    "1/note for repeate/ВУЗ/Словарь по проекту.md",
+    "1/note for repeate/strikerStat/Ansible.md",
+    "Flashcard Studio/Exams/2026-11-15 1502 exam.md",
+    "Flashcard Studio/Exams/2026-11-10 1702 exam.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4 Роль руководителя проекта.md",
+    "1/note for repeate/JavaCore/JVM.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1 Проект и процесс.md",
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/Глоссарий лекции 1.md",
     "1/СТЕНДАП.md",
     "VPN/BASE VPN.md",
     "1/note for repeate/Data Base/Orm/JPA N+1 problem.md",
     "1/note for repeate/ВУЗ/java/Spring Framework.md",
-    "1/note for repeate/JavaCore/JVM.md",
     "Flashcard Studio/Exams/2026-12-19 1831 exam.md",
     "1/note for repeate/Data Base/Команды MySQL.md",
     "1/note for repeate/ВУЗ/java/Проект экзамен 1 семестр.md",
@@ -372,7 +379,6 @@
     "1/note for repeate/JavaCore/java core notes/Hash-функции.md",
     "1/note for repeate/Spring/Spring Base.md",
     "1/note for repeate/Spring/MAVEN.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4 Роль руководителя проекта.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/Глоссарий темы 2.md",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 5 — Планирование сроков и сетевые методы.pdf",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 6 — Ресурсы, команда и конфликты.pdf",
@@ -386,11 +392,6 @@
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 1 — Программный проект и его специфика.pdf",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций",
     "1/note for repeate/ВУЗ/java/урок 2.md",
-    "1/note for repeate/ВУЗ/карьерное развитие/Резюме — Strikerstat.md",
-    "1/note for repeate/strikerStat/StrikerStat-Plane.md",
-    "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/4 Управление содержанием и требованиями.md",
-    "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/5 Планирование сроков и сетевые методы.md",
-    "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/6 Ресурсы, команда и конфликты.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов",
     "Pasted image 20261126160154.png",
     "cache.db",
