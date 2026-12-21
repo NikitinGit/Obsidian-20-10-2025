@@ -6,7 +6,7 @@
       {
         "id": "4807bb2ac28d45d8",
         "type": "tabs",
-        "dimension": 36.923873640600725,
+        "dimension": 50,
         "children": [
           {
             "id": "3ecf6f95398a7a27",
@@ -110,7 +110,7 @@
       {
         "id": "43f8f4ac8fb0ba3f",
         "type": "tabs",
-        "dimension": 63.076126359399275,
+        "dimension": 50,
         "children": [
           {
             "id": "ecc0a7fc6192e163",
@@ -132,12 +132,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1/note for repeate/ВУЗ/java/Проект экзамен 1 семестр.md",
+                "file": "1/note for repeate/Data Base/Команды MySQL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Проект экзамен 1 семестр"
+              "title": "Команды MySQL"
             }
           },
           {
@@ -174,26 +174,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VPN/BASE VPN.md",
+                "file": "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1 Проект и процесс.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "BASE VPN"
-            }
-          },
-          {
-            "id": "702123d31d6df571",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1/note for repeate/JavaCore/Асинхронное программирование CompletableFuture.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Асинхронное программирование CompletableFuture"
+              "title": "1.1 Проект и процесс"
             }
           },
           {
@@ -202,22 +188,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/Глоссарий темы 2.md",
-                "mode": "preview",
+                "file": "1/note for repeate/JavaCore/JVM.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Глоссарий темы 2"
-            }
-          },
-          {
-            "id": "dbc20d814dcef4ff",
-            "type": "leaf",
-            "state": {
-              "type": "flashcard-studio-exam",
-              "state": {},
-              "icon": "clipboard-check",
-              "title": "Exam · Глоссарий темы 2"
+              "title": "JVM"
             }
           }
         ],
@@ -255,7 +231,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Кто выделяет людей",
+                "query": "ТЗКИ",
                 "matchingCase": true,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -280,7 +256,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 361.9128303527832
+    "width": 280.6673164367676
   },
   "right": {
     "id": "44b4722d8c480464",
@@ -383,38 +359,39 @@
   },
   "active": "8322c3d8bfe7f097",
   "lastOpenFiles": [
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/Глоссарий лекции 1.md",
+    "1/СТЕНДАП.md",
+    "VPN/BASE VPN.md",
+    "1/note for repeate/Data Base/Orm/JPA N+1 problem.md",
+    "1/note for repeate/ВУЗ/java/Spring Framework.md",
+    "1/note for repeate/JavaCore/JVM.md",
+    "Flashcard Studio/Exams/2026-12-19 1831 exam.md",
+    "1/note for repeate/Data Base/Команды MySQL.md",
+    "1/note for repeate/ВУЗ/java/Проект экзамен 1 семестр.md",
     "1/note for repeate/JavaCore/Асинхронное программирование CompletableFuture.md",
+    "1/note for repeate/JavaCore/java core notes/Hash-функции.md",
+    "1/note for repeate/Spring/Spring Base.md",
+    "1/note for repeate/Spring/MAVEN.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4 Роль руководителя проекта.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/Глоссарий темы 2.md",
+    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 5 — Планирование сроков и сетевые методы.pdf",
+    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 6 — Ресурсы, команда и конфликты.pdf",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 4 — Управление содержанием и требованиями.pdf",
     "1/note for repeate/Kotlin/Kotlin Лямбда выражения.md",
     "1/note for repeate/Kotlin/Kotlin корутины.md",
-    "1/СТЕНДАП.md",
     "1/КУБИК РУБИК/Изменения зеркальности плоскостей.md",
     "1/ПОВТОРЕНИЯ КАЖДЫЙ ДЕНЬ.md",
     "1/note for repeate/strikerStat/STR-1195/migration.md",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 7 — Освоенный объём и прогноз стоимости (слайды 215–218).pdf",
-    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 6 — Ресурсы, команда и конфликты.pdf",
-    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 5 — Планирование сроков и сетевые методы.pdf",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 1 — Программный проект и его специфика.pdf",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/Глоссарий лекции 1.md",
-    "1/note for repeate/ВУЗ/java/Проект экзамен 1 семестр.md",
-    "VPN/BASE VPN.md",
     "1/note for repeate/ВУЗ/java/урок 2.md",
     "1/note for repeate/ВУЗ/карьерное развитие/Резюме — Strikerstat.md",
     "1/note for repeate/strikerStat/StrikerStat-Plane.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/4 Управление содержанием и требованиями.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/5 Планирование сроков и сетевые методы.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/6 Ресурсы, команда и конфликты.md",
-    "1/note for repeate/ВУЗ/РУПП/Вопросы общие.md",
-    "1/note for repeate/ВУЗ/РУПП/Памятка — как строить конспекты и карточки.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.5 Проекты с ИИ/1.5.4 Регуляторика и этика ИИ.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов",
-    "Flashcard Studio/Exams/2026-11-12 1636 exam.md",
-    "Flashcard Studio/Exams/2026-11-10 1702 exam.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4 Роль руководителя проекта.md",
-    "1/note for repeate/Data Base/Транзакции.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.5 Проекты с ИИ/1.5 Проекты с ИИ.md",
     "Pasted image 20261126160154.png",
     "cache.db",
     "Pasted image 20261120204343.png",
