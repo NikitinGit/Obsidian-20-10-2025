@@ -33,7 +33,10 @@
               "state": {
                 "file": "1/note for repeate/ВУЗ/Задачи.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
@@ -49,7 +52,10 @@
               "state": {
                 "file": "1/КУБИК РУБИК/Изменения зеркальности плоскостей.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
@@ -81,7 +87,10 @@
               "state": {
                 "file": "1/СТЕНДАП.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
@@ -97,7 +106,10 @@
               "state": {
                 "file": "1/note for repeate/ВУЗ/карьерное развитие/Резюме — Strikerstat.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
@@ -105,7 +117,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       },
       {
         "id": "43f8f4ac8fb0ba3f",
@@ -120,7 +132,10 @@
               "state": {
                 "file": "1/note for repeate/Spring/IoC Spring.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "IoC Spring"
@@ -134,7 +149,10 @@
               "state": {
                 "file": "1/note for repeate/Data Base/Команды MySQL.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Команды MySQL"
@@ -148,7 +166,10 @@
               "state": {
                 "file": "1/note for repeate/Data Base/Orm/JPA N+1 problem.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "JPA N+1 problem"
@@ -162,7 +183,10 @@
               "state": {
                 "file": "1/note for repeate/ВУЗ/java/Spring Framework.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Spring Framework"
@@ -174,12 +198,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1 Проект и процесс.md",
+                "file": "1/note for repeate/ВУЗ/Управление цифровым продуктом/Практика задание №1.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1.1 Проект и процесс"
+              "title": "Практика задание №1"
             }
           },
           {
@@ -188,12 +215,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1/note for repeate/ВУЗ/информацционный менеджемент/урок 2.md",
+                "file": "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/4 Управление содержанием и требованиями.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "урок 2"
+              "title": "4 Управление содержанием и требованиями"
             }
           }
         ],
@@ -231,7 +261,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "лид",
+                "query": "RICE",
                 "matchingCase": true,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -358,40 +388,41 @@
       "flashcard-studio:Study flashcards": false
     }
   },
-  "active": "f45bc44579d0f6e2",
+  "active": "98421853c07cd2dd",
   "lastOpenFiles": [
-    "1/note for repeate/ВУЗ/Словарь по проекту.md",
-    "1/note for repeate/strikerStat/Ansible.md",
-    "Flashcard Studio/Exams/2026-11-15 1502 exam.md",
-    "Flashcard Studio/Exams/2026-11-10 1702 exam.md",
+    "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/4 Управление содержанием и требованиями.md",
+    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 4 — Управление содержанием и требованиями.pdf",
+    "1/note for repeate/ВУЗ/Управление цифровым продуктом/Практика задание №1.md",
+    "1/note for repeate/ВУЗ/Управление цифровым продуктом/2 - юнит экономика.md",
+    "1/note for repeate/ВУЗ/карьерное развитие/11.md",
+    "Pasted image 20261225204427.png",
     "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.4 Роль руководителя проекта/1.4 Роль руководителя проекта.md",
-    "1/note for repeate/JavaCore/JVM.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1 Проект и процесс.md",
-    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/Глоссарий лекции 1.md",
     "1/СТЕНДАП.md",
-    "VPN/BASE VPN.md",
+    "1/КУБИК РУБИК/Изменения зеркальности плоскостей.md",
+    "1/note for repeate/ВУЗ/карьерное развитие/Резюме — Strikerstat.md",
+    "1/note for repeate/ВУЗ/Задачи.md",
+    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 7 — Освоенный объём и прогноз стоимости (слайды 215–218).pdf",
+    "1/note for repeate/ВУЗ/карьерное развитие/10.md",
+    "1/note for repeate/LINUX/LINUX_BASE.md",
+    "1/note for repeate/Spring/IoC Spring.md",
+    "1/note for repeate/Data Base/Команды MySQL.md",
     "1/note for repeate/Data Base/Orm/JPA N+1 problem.md",
     "1/note for repeate/ВУЗ/java/Spring Framework.md",
-    "Flashcard Studio/Exams/2026-12-19 1831 exam.md",
-    "1/note for repeate/Data Base/Команды MySQL.md",
-    "1/note for repeate/ВУЗ/java/Проект экзамен 1 семестр.md",
-    "1/note for repeate/JavaCore/Асинхронное программирование CompletableFuture.md",
-    "1/note for repeate/JavaCore/java core notes/Hash-функции.md",
-    "1/note for repeate/Spring/Spring Base.md",
-    "1/note for repeate/Spring/MAVEN.md",
-    "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов/Глоссарий темы 2.md",
+    "Flashcard Studio/Exams/2026-12-24 2330 exam.md",
+    "1/note for repeate/LINUX/CURL.md",
+    "1/note for repeate/LINUX/PROCESSES.md",
+    "1/note for repeate/ВУЗ/Словарь по проекту.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/Глоссарий лекции 1.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.3 Статистика провалов и успехов/1.3 Статистика провалов и успехов.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.2 Особенности программного проекта/1.2 Особенности программного проекта.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1 Проект и процесс.md",
+    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 1 — Программный проект и его специфика.pdf",
+    "1/note for repeate/ВУЗ/информацционный менеджемент/урок 2.md",
+    "1/note for repeate/ВУЗ/РУПП/Лекция 1. Программный проект/1.1 Проект и процесс/1.1 Проект и процесс.md~",
+    "1/note for repeate/strikerStat/Ansible.md",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 5 — Планирование сроков и сетевые методы.pdf",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 6 — Ресурсы, команда и конфликты.pdf",
-    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 4 — Управление содержанием и требованиями.pdf",
-    "1/note for repeate/Kotlin/Kotlin Лямбда выражения.md",
-    "1/note for repeate/Kotlin/Kotlin корутины.md",
-    "1/КУБИК РУБИК/Изменения зеркальности плоскостей.md",
-    "1/ПОВТОРЕНИЯ КАЖДЫЙ ДЕНЬ.md",
-    "1/note for repeate/strikerStat/STR-1195/migration.md",
-    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 7 — Освоенный объём и прогноз стоимости (слайды 215–218).pdf",
-    "1/note for repeate/ВУЗ/РУПП/Слайды лекций/РУПП — лекция 1 — Программный проект и его специфика.pdf",
     "1/note for repeate/ВУЗ/РУПП/Слайды лекций",
-    "1/note for repeate/ВУЗ/java/урок 2.md",
     "1/note for repeate/ВУЗ/РУПП/Тема 2. Планирование программных проектов",
     "Pasted image 20261126160154.png",
     "cache.db",
@@ -403,9 +434,7 @@
     "Pasted image 20261106195950.png",
     "Pasted image 20261106194311.png",
     "Pasted image 20261106192715.png",
-    "Flashcard Studio/Exams",
     "Pasted image 20261102184354.png",
-    "Pasted image 20261102183028.png",
     "testFolder/demo canvas.canvas",
     "Untitled 1.canvas",
     "Untitled.canvas"
